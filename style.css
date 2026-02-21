@@ -1,0 +1,120 @@
+body{
+margin:0;
+background:black;
+color:gold;
+font-family:'Cinzel',serif;
+text-align:center;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:0;
+}
+
+.capa{
+position:fixed;
+width:100%;
+height:100vh;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:10;
+cursor:pointer;
+transition:1.5s;
+}
+
+.selo{
+background:linear-gradient(145deg,#d4af37,#ffd700);
+width:160px;
+height:160px;
+border-radius:50%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-family:'Great Vibes',cursive;
+font-size:40px;
+color:black;
+box-shadow:0 0 30px gold;
+}
+
+.selo span{
+font-size:14px;
+font-family:'Cinzel',serif;
+}
+
+.convite{
+opacity:0;
+position:relative;
+z-index:1;
+padding:60px 20px;
+transition:2s;
+max-width:800px;
+margin:auto;
+}
+
+.nome{
+font-family:'Great Vibes',cursive;
+font-size:60px;
+}
+
+.frase-impacto{
+font-style:italic;
+margin-bottom:15px;
+}
+
+.tema{
+letter-spacing:3px;
+margin-bottom:20px;
+}
+
+.texto p{
+margin-bottom:15px;
+line-height:1.6;
+}
+
+.info{
+margin:20px 0;
+font-size:18px;
+}
+
+.detalhes{
+margin-top:30px;
+border-top:1px solid gold;
+padding-top:20px;
+font-size:15px;
+}
+
+button{
+background:transparent;
+border:1px solid gold;
+color:gold;
+padding:12px 30px;
+cursor:pointer;
+transition:.4s;
+margin-top:20px;
+}
+
+button:hover{
+background:gold;
+color:black;
+}
+
+.brinde{
+font-size:50px;
+margin-top:20px;
+animation:brinde 1s infinite alternate;
+}
+
+@keyframes brinde{
+from{transform:rotate(-10deg);}
+to{transform:rotate(10deg);}
+}
+
+@media(max-width:600px){
+.nome{font-size:40px;}
+}
